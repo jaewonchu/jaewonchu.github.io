@@ -16,6 +16,7 @@ I am broadly interested in building <strong>recursively self-improving agentic A
 
 News
 ------
+**[26.12]** **Our paper** on skill optimization has been accepted for **ICLR 2027.**<br>
 **[26.09]** **Our paper** on prompt optimization for MAS has been accepted for **NeurIPS 2026.**<br>
 **[26.09]** **Our paper** on skill optimization has been accepted for **EMNLP Workshop 2026.**<br>
 **[26.09]** I am honored to serve as a **reviewer** for **ICLR 2027.**<br>
@@ -37,7 +38,9 @@ News
 Selected Publications
 ------
 (*) denotes equal contribution
-
+- [Retrieval-Augmented Skill Optimization via Cross-Harness Adaptation](https://arxiv.org/pdf/2609.38024)<br>
+  <strong>Jaewon Chu</strong>,  Ji Soo Lee, Jihwan Park, Dohwan Ko, Jeehye Na, Seunghun Lee, Taehoon Lee, Minseo Yoon, Minseok Joo, Yunyang Xiong, Hyunwoo J. Kim<br>
+  _International Conference on Learning Representations_ <strong>(ICLR)</strong>, 2027<br>
 - [AgentGrad: Intervention-guided Prompt Optimization for Multi Agent Systems](https://arxiv.org/pdf/2609.08572)<br>
   <strong>Jaewon Chu</strong>, Jinwoo Seo, Jaewon Cho, Jeehye Na, Yunyang Xiong, Youngdae Kim, Hyunwoo J. Kim<br>
   _Advances in Neural Information Processing Systems_ <strong>(NeurIPS)</strong>, 2026<br>
